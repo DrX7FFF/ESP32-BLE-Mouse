@@ -1,5 +1,11 @@
 # ESP32 BLE Mouse library
 
+> **Fork of [T-vK/ESP32-BLE-Mouse](https://github.com/T-vK/ESP32-BLE-Mouse)** (unmaintained since 2024).
+> Adds the fix from upstream PR [#86](https://github.com/T-vK/ESP32-BLE-Mouse/pull/86): `.c_str()` calls needed by the BLE library of arduino-esp32 v3.x (`std::string` → `String`).
+> Builds with arduino-esp32 2.0.17 (PlatformIO `espressif32@7.x`) and 3.3.12 (`espressif32@8.0.0`).
+>
+> PlatformIO: `lib_deps = https://github.com/DrX7FFF/ESP32-BLE-Mouse.git#v0.3.2`
+
 This library allows you to make the ESP32 act as a Bluetooth Mouse and control what it does. E.g. move the mouse, scroll, make a click etc.
 
 You might also be interested in:
